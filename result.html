@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Interview Questions</title>
+    <style>
+        body { background:#0f0c29; color:white; font-family:Arial; padding:40px; }
+        .card { background:#1e1e3f; padding:20px; margin-bottom:15px; border-radius:10px; }
+    </style>
+</head>
+<body>
+    <h2>Hello {{ fullname }} 👋</h2>
+    <h3>Difficulty: {{ difficulty }}</h3>
+
+    {% for item in qna_pairs %}
+        <div class="card">
+            <b>Q:</b> {{ item.question }}<br><br>
+            <b>A:</b> {{ item.answer }}
+        </div>
+    {% endfor %}
+
+    <a href="/">⬅ Go Back</a>
+</body>
+</html>
